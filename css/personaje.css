@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#07111f;
+    color:white;
+}
+
+
+
+header{
+    background:linear-gradient(
+        90deg,
+        #2dc6cf,
+        #b4e61e
+    );
+
+    text-align:center;
+    padding:25px;
+    color:#07111f;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:8px;
+}
+
+header p{
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.btn-volver{
+    display:inline-block;
+    background:#c8e61d;
+    color:#07111f;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+
+
+.contenedor{
+    width:90%;
+    max-width:1100px;
+    margin:30px auto;
+}
+
+
+.personaje-card{
+    background:#1c2639;
+    border-radius:18px;
+    padding:20px;
+    display:flex;
+    gap:20px;
+}
+
+.personaje-card img{
+    width:240px;
+    border-radius:15px;
+}
+
+.info{
+    flex:1;
+}
+
+.info h2{
+    color:#b4e61e;
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.datos{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.dato{
+    background:#091428;
+    padding:15px;
+    border-radius:10px;
+}
+
+.dato span{
+    color:#8b96a9;
+    display:block;
+    margin-bottom:5px;
+}
+
+.dato strong{
+    font-size:1.1rem;
+}
+
+
+
+.titulo-episodios{
+    color:#b4e61e;
+    margin-top:35px;
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+.episodios{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.episodio{
+    background:#1c2639;
+    border-radius:12px;
+    padding:15px;
+}
+
+.episodio h3{
+    color:#00b5ff;
+    margin-bottom:15px;
+}
+
+.episodio p{
+    margin-bottom:10px;
+}
